@@ -1,0 +1,9 @@
+body {
+    background-color: rgb(212, 173, 230);
+}
+
+h1 {
+    color: red;
+    text-align: center;
+    font-size: 40px;
+}
